@@ -6,6 +6,8 @@
 [![TOPdesk](https://img.shields.io/badge/bron-TOPdesk%20Cloud-003A5D)](https://www.topdesk.com)
 [![Gemini](https://img.shields.io/badge/LLM-Google%20Gemini-4285F4)](https://ai.google.dev)
 
+![TOPdesk-AI-intake-Workflow Banner](TOPdesk-AI-intake-Workflow.png)
+
 ---
 
 ## Inhoudsopgave
